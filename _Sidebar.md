@@ -1,4 +1,4 @@
-[Home](https://github.com/SheepyDev/material-imageglass-themes/wiki)
+### Steps:
 
 [1. Go to "Settings"](https://github.com/SheepyDev/material-imageglass-themes/wiki/1.-Go-to-%22Settings%22)
 
