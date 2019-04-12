@@ -2,6 +2,8 @@ Welcome to the material-imageglass-themes wiki!
 
 Here you can find a guide how to install an ImageGlass theme.
 
+Video guide: https://www.youtube.com/watch?v=GR1hU4PeHMA
+
 ### Steps:
 
 [1. Go to "Settings"](https://github.com/SheepyDev/material-imageglass-themes/wiki/1.-Go-to-%22Settings%22)
